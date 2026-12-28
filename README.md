@@ -1,2 +1,2 @@
-# cpp-500-
+# cpp-500+ solutions
 500+ rating DSA, CP solutions,edge case ...........
