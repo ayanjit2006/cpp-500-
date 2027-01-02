@@ -35,33 +35,38 @@ Output
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0.13 s  
+**Runtime:** 0.15 s  
 **Memory:** N/A  
-**Submitted:** 2027-01-02T13:46:37.453Z  
+**Submitted:** 2027-01-02T13:48:07.764Z  
 
 ```cpp
 #include <iostream>
+#include <vector>
+#include <algorithm>
+
 using namespace std;
-int main(){
+
+int main() {
+    
+    
     int t;
-    cin>>t;
-    while(t--){
+    cin >> t;
+    while(t--) {
         int n;
-        cin>>n;
-        int arr[n];
-        for(int i=0;i<n;i++){
-            cin>>arr[i];
+        cin >> n;
+        
+        int tallest = 0; // Constraints state height >= 0
+        for(int i = 0; i < n; i++) {
+            int height;
+            cin >> height;
+            // Update the maximum height on the fly (O(1) space complexity)
+            tallest = max(tallest, height);
         }
-        int maximum = arr[0];
-        for(int i=0;i<n;i++){
-            if(arr[i]>maximum) maximum= arr[i];
-        }
-        cout<<maximum<<endl;
+        
+        cout << tallest << "\n";
     }
+    return 0;
 }
-
-
-
 ```
 
 ---
